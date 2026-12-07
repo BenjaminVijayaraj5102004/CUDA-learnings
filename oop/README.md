@@ -1,12 +1,15 @@
-# In this folder shows how i understaned opps concepts in simpilar way so it helps me for upcoming cuda learnings
+# In this folder you can see how simple is oops concepts . Most of the code and         structure for it easy to readable and re-write it on our own 
 
+# Rules to learn . 
+  ~ See the definition syntax and the code flow
+  ~ Dont blindly memories it . if syntax is forgotten no issue concept need to be 
+    in grisp. 
 
-# Most of the time . I focus on syntax and the outcomes how a data types and functions role playes in software developments .
 
 # Roadmap - oops
    1. lesson1 -> class & variables
-   2. lesson2 -> Encapsulation
-   3. lesson3 -> Polymorphism 
+   2. lesson2 -> Encapsulation -> Private
+   3. lesson3 -> Protected method implementation
 
 
 # lesson access : 
