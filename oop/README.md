@@ -10,7 +10,9 @@
 
 
 # lesson access : 
-    gc++ lesson_name.cpp -o ( lesson or output ) 
+```bash
+    g++ lesson_name.cpp -o output
+./output
+```
 
-
-# Happy Learnig 👍🥰
+Happy Learnig 👍🥰
