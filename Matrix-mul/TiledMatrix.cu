@@ -3,7 +3,7 @@
 #include <cmath>
 #include <cuda_runtime.h>
 
-#define TILE_SIZE 16
+#define TILE_SIZE 32
 
 #define CUDA_CHECK(call) \
     do { \
