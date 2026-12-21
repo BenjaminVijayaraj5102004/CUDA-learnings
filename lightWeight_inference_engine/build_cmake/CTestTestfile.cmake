@@ -1,0 +1,38 @@
+# CMake generated Testfile for 
+# Source directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine
+# Build directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+add_test(engine_e2e "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/engine_e2e")
+set_tests_properties(engine_e2e PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;75;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_embedding "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_embedding")
+set_tests_properties(test_embedding PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;88;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_rmsnorm "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_rmsnorm")
+set_tests_properties(test_rmsnorm PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;89;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_rope "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_rope")
+set_tests_properties(test_rope PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;90;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_residual "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_residual")
+set_tests_properties(test_residual PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;91;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_gemm "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_gemm")
+set_tests_properties(test_gemm PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;92;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_softmax "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_softmax")
+set_tests_properties(test_softmax PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;93;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_flashattention "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_flashattention")
+set_tests_properties(test_flashattention PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;94;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_swiglu "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_swiglu")
+set_tests_properties(test_swiglu PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;95;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_q4gemv "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_q4gemv")
+set_tests_properties(test_q4gemv PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;96;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_kvcache "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_kvcache")
+set_tests_properties(test_kvcache PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;97;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_paged_attention "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_paged_attention")
+set_tests_properties(test_paged_attention PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;98;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_flash_decoding "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_flash_decoding")
+set_tests_properties(test_flash_decoding PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;99;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_radix_cache "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_radix_cache")
+set_tests_properties(test_radix_cache PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;100;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_sampler "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_sampler")
+set_tests_properties(test_sampler PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;85;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;101;add_kernel_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")
+add_test(test_posix_pybind "/usr/bin/cmake" "-E" "env" "PYTHONPATH=/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake" "/home/benju/vllm-env/bin/python" "/mnt/e/c++ (cuda)/lightWeight_inference_engine/tests/test_posix_pybind.py")
+set_tests_properties(test_posix_pybind PROPERTIES  _BACKTRACE_TRIPLES "/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;129;add_test;/mnt/e/c++ (cuda)/lightWeight_inference_engine/CMakeLists.txt;0;")

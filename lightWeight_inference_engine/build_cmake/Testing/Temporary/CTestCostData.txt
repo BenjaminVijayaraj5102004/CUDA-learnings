@@ -1,0 +1,17 @@
+engine_e2e 3 0.514732
+test_embedding 3 0.253344
+test_rmsnorm 3 0.130377
+test_rope 3 0.124378
+test_residual 3 0.127803
+test_gemm 3 0.158979
+test_softmax 3 0.171087
+test_flashattention 3 0.140334
+test_swiglu 3 0.203992
+test_q4gemv 3 0.525673
+test_kvcache 3 0.132573
+test_paged_attention 3 0.122598
+test_flash_decoding 3 0.129903
+test_radix_cache 3 0.00231162
+test_sampler 3 0.131294
+test_posix_pybind 3 0.931896
+---

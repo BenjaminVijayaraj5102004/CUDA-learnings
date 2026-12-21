@@ -1,0 +1,1 @@
+-I"/mnt/e/c++ (cuda)/lightWeight_inference_engine/include" -isystem "/usr/local/cuda/targets/x86_64-linux/include" -isystem "/usr/local/cuda/targets/x86_64-linux/include/cccl"

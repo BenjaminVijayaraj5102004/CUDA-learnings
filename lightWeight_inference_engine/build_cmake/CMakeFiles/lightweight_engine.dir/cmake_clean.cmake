@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/lightweight_engine.dir/decode/FlashDecoding.cu.o"
+  "CMakeFiles/lightweight_engine.dir/decode/FlashDecoding.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/decode/KVCache.cu.o"
+  "CMakeFiles/lightweight_engine.dir/decode/KVCache.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/decode/PagedAttention.cu.o"
+  "CMakeFiles/lightweight_engine.dir/decode/PagedAttention.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/decode/Q4Gemv.cu.o"
+  "CMakeFiles/lightweight_engine.dir/decode/Q4Gemv.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/decode/RadixCache.cpp.o"
+  "CMakeFiles/lightweight_engine.dir/decode/RadixCache.cpp.o.d"
+  "CMakeFiles/lightweight_engine.dir/decode/sampler.cu.o"
+  "CMakeFiles/lightweight_engine.dir/decode/sampler.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/posix/PosixEngine.cu.o"
+  "CMakeFiles/lightweight_engine.dir/posix/PosixEngine.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/posix/Tokenizer.cpp.o"
+  "CMakeFiles/lightweight_engine.dir/posix/Tokenizer.cpp.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/Embedding.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/Embedding.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/RMSnorm.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/RMSnorm.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/Rope.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/Rope.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/Swiglu.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/Swiglu.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/flashattention.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/flashattention.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/gemm.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/gemm.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/resuidal.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/resuidal.cu.o.d"
+  "CMakeFiles/lightweight_engine.dir/prefill/softmax.cu.o"
+  "CMakeFiles/lightweight_engine.dir/prefill/softmax.cu.o.d"
+  "liblightweight_engine.a"
+  "liblightweight_engine.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CUDA CXX)
+  include(CMakeFiles/lightweight_engine.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
