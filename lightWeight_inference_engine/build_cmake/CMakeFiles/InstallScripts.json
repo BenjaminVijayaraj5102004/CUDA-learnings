@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/lightweight_engine_shared.dir/link.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/FlashDecoding.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/FlashDecoding.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/KVCache.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/KVCache.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/PagedAttention.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/PagedAttention.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/Q4Gemv.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/Q4Gemv.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/RadixCache.cpp.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/RadixCache.cpp.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/sampler.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/decode/sampler.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/posix/PosixEngine.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/posix/PosixEngine.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/posix/Tokenizer.cpp.o"
+  "CMakeFiles/lightweight_engine_shared.dir/posix/Tokenizer.cpp.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Embedding.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Embedding.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/RMSnorm.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/RMSnorm.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Rope.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Rope.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Swiglu.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/Swiglu.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/flashattention.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/flashattention.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/gemm.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/gemm.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/resuidal.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/resuidal.cu.o.d"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/softmax.cu.o"
+  "CMakeFiles/lightweight_engine_shared.dir/prefill/softmax.cu.o.d"
+  "liblightweight_engine.pdb"
+  "liblightweight_engine.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CUDA CXX)
+  include(CMakeFiles/lightweight_engine_shared.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

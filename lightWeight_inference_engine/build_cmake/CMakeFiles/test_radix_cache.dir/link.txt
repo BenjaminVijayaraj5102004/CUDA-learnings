@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/test_radix_cache.dir/link.d CMakeFiles/test_radix_cache.dir/decode/RadixCache.cpp.o -o test_radix_cache

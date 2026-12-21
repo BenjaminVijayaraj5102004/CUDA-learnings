@@ -1,0 +1,283 @@
+Start testing: Dec 21 10:37 UTC
+----------------------------------------------------------
+1/16 Testing: engine_e2e
+1/16 Test: engine_e2e
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/engine_e2e"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"engine_e2e" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+=== Lightweight sm_75 Quantized Inference Engine E2E Test ===
+[E2E] Prefill(32 toks): 8.93158 ms -> tok=453 | RadixHit=32 toks | Decode(1 tok): 1.33581 ms -> tok=453
+Result: PASS
+<end of output>
+Test time =   1.54 sec
+----------------------------------------------------------
+Test Passed.
+"engine_e2e" end time: Dec 21 10:37 UTC
+"engine_e2e" time elapsed: 00:00:01
+----------------------------------------------------------
+
+2/16 Testing: test_embedding
+2/16 Test: test_embedding
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_embedding"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_embedding" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[Embedding] FP32 max_err=0 | Q8 cos_sim=0.999997 | Q4 cos_sim=0.999188 | Q4 time=0.0306848 ms
+Result: PASS
+<end of output>
+Test time =   0.76 sec
+----------------------------------------------------------
+Test Passed.
+"test_embedding" end time: Dec 21 10:37 UTC
+"test_embedding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/16 Testing: test_rmsnorm
+3/16 Test: test_rmsnorm
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_rmsnorm"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_rmsnorm" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[RMSNorm] F32 max_err=4.76837e-07 | F16 max_err=0.00207138 | Fused+Q8 cos_sim=0.999996 | BW=77.42 GB/s
+Result: PASS
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"test_rmsnorm" end time: Dec 21 10:37 UTC
+"test_rmsnorm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/16 Testing: test_rope
+4/16 Test: test_rope
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_rope"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_rope" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[RoPE] Q_f32 max_err=9.67085e-06 | K_f32 max_err=9.65595e-06 | Q_f16_neox max_err=0.000778317 | time=0.169824 ms
+Result: PASS
+<end of output>
+Test time =   0.37 sec
+----------------------------------------------------------
+Test Passed.
+"test_rope" end time: Dec 21 10:37 UTC
+"test_rope" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/16 Testing: test_residual
+5/16 Test: test_residual
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_residual"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_residual" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[Residual] Add max_err=0 | FusedAddRMSNorm hidden_err=0 | norm_err=2.38419e-07 | time=0.34816 ms
+Result: PASS
+<end of output>
+Test time =   0.38 sec
+----------------------------------------------------------
+Test Passed.
+"test_residual" end time: Dec 21 10:37 UTC
+"test_residual" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/16 Testing: test_gemm
+6/16 Test: test_gemm
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_gemm"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_gemm" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[GEMM W8A8 dp4a] cos_sim=1 | max_err=0.127403 | 0.0837088 ms (1732.89 GOPS)
+[GEMM W4_0xA8 dp4a] cos_sim=0.999993 | max_err=0.580143 | 0.0815808 ms (1778.09 GOPS)
+[GEMM W4_1xA8 dp4a] cos_sim=0.999998 | max_err=0.260674 | 0.0861712 ms (1683.37 GOPS)
+[GEMM W4_0xA16] cos_sim=0.999993 | max_err=0.554131 | 0.200765 ms (722.526 GOPS)
+[GEMM W4A8 Bench 256x2048x2048] 0.797571 ms (2692.53 GOPS)
+Result: PASS
+<end of output>
+Test time =   0.48 sec
+----------------------------------------------------------
+Test Passed.
+"test_gemm" end time: Dec 21 10:37 UTC
+"test_gemm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/16 Testing: test_softmax
+7/16 Test: test_softmax
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_softmax"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_softmax" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[Softmax] CausalWarp max_err=2.98023e-08 | VocabBlock32k max_err=2.91038e-11 | time=0.209664 ms
+Result: PASS
+<end of output>
+Test time =   0.51 sec
+----------------------------------------------------------
+Test Passed.
+"test_softmax" end time: Dec 21 10:37 UTC
+"test_softmax" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/16 Testing: test_flashattention
+8/16 Test: test_flashattention
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_flashattention"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_flashattention" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[FlashAttention] GQA Causal F32 max_err=3.20375e-07 | F16 max_err=0.000479758 | time=0.336843 ms
+Result: PASS
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"test_flashattention" end time: Dec 21 10:37 UTC
+"test_flashattention" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/16 Testing: test_swiglu
+9/16 Test: test_swiglu
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_swiglu"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_swiglu" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[SwiGLU] Act_F32 max_err=9.15527e-05 | FusedQ4 cos_sim=0.999981 | FusedQ4 time=0.105528 ms
+Result: PASS
+<end of output>
+Test time =   0.61 sec
+----------------------------------------------------------
+Test Passed.
+"test_swiglu" end time: Dec 21 10:37 UTC
+"test_swiglu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/16 Testing: test_q4gemv
+10/16 Test: test_q4gemv
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_q4gemv"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_q4gemv" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[Q4Gemv W4_0xA8 dp4a] cos_sim=0.999974 | 0.0863123 ms | Eff BW=109.338 GB/s
+[Q4Gemv W4_1xA8 dp4a] cos_sim=0.999992 | 0.0811622 ms | Eff BW=116.276 GB/s
+[Q4Gemv W4_0xA16] cos_sim=0.999974 | 0.453441 ms | Eff BW=20.8124 GB/s
+[Q4Gemv W8xA8 dp4a] cos_sim=0.999999 | 0.107089 ms | Eff BW=166.457 GB/s
+Result: PASS
+<end of output>
+Test time =   1.58 sec
+----------------------------------------------------------
+Test Passed.
+"test_q4gemv" end time: Dec 21 10:37 UTC
+"test_q4gemv" time elapsed: 00:00:01
+----------------------------------------------------------
+
+11/16 Testing: test_kvcache
+11/16 Test: test_kvcache
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_kvcache"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_kvcache" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[KVCache] Q8 K cos_sim=0.999994 | Q8 V cos_sim=0.999995
+Result: PASS
+<end of output>
+Test time =   0.40 sec
+----------------------------------------------------------
+Test Passed.
+"test_kvcache" end time: Dec 21 10:37 UTC
+"test_kvcache" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/16 Testing: test_paged_attention
+12/16 Test: test_paged_attention
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_paged_attention"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_paged_attention" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[PagedAttention] FP16KV max_err=9.01967e-05 | Q8KV cos_sim=0.999957 | time=0.053536 ms
+Result: PASS
+<end of output>
+Test time =   0.37 sec
+----------------------------------------------------------
+Test Passed.
+"test_paged_attention" end time: Dec 21 10:37 UTC
+"test_paged_attention" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/16 Testing: test_flash_decoding
+13/16 Test: test_flash_decoding
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_flash_decoding"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_flash_decoding" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[FlashDecoding] Split=8 Seq=1024 Q8KV cos_sim=1 | time=0.068096 ms
+Result: PASS
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"test_flash_decoding" end time: Dec 21 10:37 UTC
+"test_flash_decoding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/16 Testing: test_radix_cache
+14/16 Test: test_radix_cache
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_radix_cache"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_radix_cache" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[RadixCache] Prefix match, edge split, intra-block BOS divergence, ref lock & LRU eviction OK
+Result: PASS
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_radix_cache" end time: Dec 21 10:37 UTC
+"test_radix_cache" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/16 Testing: test_sampler
+15/16 Test: test_sampler
+Command: "/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake/test_sampler"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_sampler" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[Sampler] Greedy=OK | TopK/TopP(32K vocab)=OK | time=0.699424 ms
+Result: PASS
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"test_sampler" end time: Dec 21 10:37 UTC
+"test_sampler" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/16 Testing: test_posix_pybind
+16/16 Test: test_posix_pybind
+Command: "/usr/bin/cmake" "-E" "env" "PYTHONPATH=/mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake" "/home/benju/vllm-env/bin/python" "/mnt/e/c++ (cuda)/lightWeight_inference_engine/tests/test_posix_pybind.py"
+Directory: /mnt/e/c++ (cuda)/lightWeight_inference_engine/build_cmake
+"test_posix_pybind" start time: Dec 21 10:37 UTC
+Output:
+----------------------------------------------------------
+[pybind+POSIX] Q4 GEMM/GEMV OK | mmap roundtrip=[231, 90, 247, 75, 74, 155, 119, 198] | radix_hit=16 | VRAM weights=0.20 MB
+Result: PASS
+<end of output>
+Test time =   2.80 sec
+----------------------------------------------------------
+Test Passed.
+"test_posix_pybind" end time: Dec 21 10:37 UTC
+"test_posix_pybind" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 21 10:37 UTC
